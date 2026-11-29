@@ -23,3 +23,6 @@ Steps: take a sample from your own arm, scrape the grey mould from the freezer c
 ## Development
 - Blender assets: `tools/make_net.py` then `tools/crunch_net.py` (Greta, the syringe and dish).
 - Test hooks: `HW.dbg.begin()`, `go(0-7)`, `tp`, `turn()`, `state()`, `HW.step(seconds)`; `tools/playbot.js` plays with input events only.
+
+## Windows download
+`NetWeight-win64.exe` on the [releases page](https://github.com/advaithsajith/net-weight/releases) runs the same game in its own window. It needs Microsoft Edge or Chrome, installs nothing, and is not code-signed, so Windows SmartScreen will ask before the first run.
